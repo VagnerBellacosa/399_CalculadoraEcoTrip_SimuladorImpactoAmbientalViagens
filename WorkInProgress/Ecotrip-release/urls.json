@@ -1,0 +1,27 @@
+{
+  "app": {
+    "dev": "localhost",
+    "staging": "staging.ecotrip.meblabs.dev",
+    "production": "ecotrip.meblabs.dev"
+  },
+  "cp": {
+    "dev": "localhost:3000",
+    "staging": "cp.staging.ecotrip.meblabs.dev",
+    "production": "cp.ecotrip.meblabs.dev"
+  },
+  "administration": {
+    "dev": "localhost:5000",
+    "staging": "administration.staging.ecotrip.meblabs.dev",
+    "production": "administration.ecotrip.meblabs.dev"
+  },
+  "auth": {
+    "dev": "dev-__username__-ecotrip-meblabs",
+    "staging": "staging-ecotrip-meblabs",
+    "production": "ecotrip-meblabs"
+  },
+  "data-elaboration": {
+    "dev": "de-__username__.dev.ecotrip.meblabs.dev",
+    "staging": "de.staging.ecotrip.meblabs.dev",
+    "production": "de.ecotrip.meblabs.dev"
+  }
+}
